@@ -26,14 +26,14 @@ PDP is a core component of [Filecoin Onchain Cloud (FOC)](../../build/filecoin-o
 
 ## What PDP replaces
 
-PDP replaces older programmatic storage patterns built around direct Deal Client contracts and RaaS. Those workflows are preserved as [legacy reference material](../../reference/general/legacy-content.md) only.
+PDP replaces older programmatic storage patterns built around direct Deal Client contracts and RaaS. Those workflows are preserved as [legacy reference material](../../store-data/README.md) only.
 
 ## Getting started
 
 1. **Learn about FOC** at [Filecoin Onchain Cloud](../../build/filecoin-onchain-cloud/README.md).
 2. **Run a PDP provider** — start the Curio-PDP Docker stack and follow the web guide ([Run a PDP provider](install-and-run-pdp.md) · [Curio-PDP](https://docs.curiostorage.org/getting-started/curio-pdp)).
 3. **Build with the Synapse SDK** using the [FOC developer guides](https://docs.filecoin.cloud/developer-guides).
-4. **Choose a storage path** via [Upload to Filecoin](../../getting-started/how-storage-works/upload-to-filecoin.md).
+4. **Choose a storage path** via [Choose a storage option](../../getting-started/choose-a-storage-option.md).
 
 ## Resources
 
