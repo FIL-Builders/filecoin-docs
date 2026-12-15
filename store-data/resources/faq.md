@@ -38,7 +38,7 @@ New uploads fail, and providers can end your storage and remove your data. Watch
 
 ### Can I pay without crypto?
 
-You don't need to hold crypto first. In the Filecoin Console you can pay by card. If you want S3-compatible storage billed like a regular cloud service, use Fil One. See [Storage onramps](../tools/storage-onramps.md).
+You don't need to hold crypto first. In the [Filecoin Console](https://pay.filecoin.cloud/console) you can pay by card: you buy USDC, and the console swaps it to USDFC and deposits it for you. See the [Quickstart](../../getting-started/quickstart.md). If you want S3-compatible storage billed like a regular cloud service, use Fil One. See [Storage onramps](../tools/storage-onramps.md).
 
 ## Storage
 
