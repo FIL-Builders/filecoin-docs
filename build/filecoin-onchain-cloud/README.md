@@ -10,7 +10,7 @@ description: >-
 Filecoin Onchain Cloud (FOC) is a programmable storage platform built on the Filecoin Virtual Machine. It combines storage, cryptographic storage verification, retrieval, and payments into one stack, and offers two storage services:
 
 * **Filecoin Warm Storage Service (FWSS)** for data that applications read often. Providers keep the data unsealed and hot, and prove it with Proof of Data Possession (PDP).
-* **Filecoin Cold Storage Service (FCSS)** for archives and large datasets that must be preserved and verifiable but are read rarely. Providers seal two copies of the data with Proof of Replication (PoRep) under deals with service-level terms the client sets.
+* **Filecoin archival storage (FCSS)** for archives and large datasets that must be preserved and verifiable but are read rarely. Providers seal two copies of the data with Proof of Replication (PoRep) under deals with service-level terms the client sets.
 
 Both services pay storage providers through Filecoin Pay, in USDFC, on on-chain payment rails.
 

@@ -1,12 +1,12 @@
 ---
 description: >-
-  The PoRep Market contracts behind archival storage (FCSS): how deals are
+  The PoRep Market contracts behind archival storage: how deals are
   matched to providers, how storage is checked, and how providers are paid.
 ---
 
 # PoRep Market contracts
 
-**The PoRep Market is the set of contracts behind archival storage, the Filecoin Cold Storage Service (FCSS) of Filecoin Cloud.** It matches each client deal to a storage provider's offer, checks that the provider sealed the data, and controls when Filecoin Pay pays the provider.
+**The PoRep Market is the set of contracts behind Filecoin archival storage.** It matches each client deal to a storage provider's offer, checks that the provider sealed the data, and controls when Filecoin Pay pays the provider.
 
 Source: [fidlabs/porep-market](https://github.com/fidlabs/porep-market). Addresses: [Contract addresses](addresses.md#archival-storage-porep-market). FCSS runs on Mainnet only.
 
